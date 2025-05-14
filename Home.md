@@ -31,10 +31,6 @@ O projeto segue a Clean Architecture simplificada com separação clara entre re
 
 sos-backend/
 ├── src/
-![DiagramaComponentes](https://github.com/user-attachments/assets/7df966bf-5a37-408a-82bf-3ba4c11b19fc)
-![DiagramaContainer](https://github.com/user-attachments/assets/7e866acf-e6a9-4de4-9f9e-debab54d6513)
-![DiagramaContexto](https://github.com/user-attachments/assets/bb955cad-3963-42a9-a850-ce09168a963f)
-
 │ ├── controllers/
 │ ├── services/
 │ ├── models/ ← Persistência via JSON
@@ -49,13 +45,15 @@ sos-backend/
 
 ## 🧩 C4 Diagrams
 
-### 1. Diagrama de Contexto ![Contexto](images/Contexto.png)
+### 1. Diagrama de Contexto 
+![DiagramaContexto](https://github.com/user-attachments/assets/6c161b7d-2086-4a88-9c8e-2bbc68caeee6)
 
-### 2. Diagrama de Containers ![Containers](images/Container.png)
+### 2. Diagrama de Containers 
+![DiagramaContainer](https://github.com/user-attachments/assets/c78a1110-7cc5-47dc-8de9-29250ca4e7d6)
 
-### 3. Diagrama de Componentes ![Componentes](images/Componente.png)
+### 3. Diagrama de Componentes 
+![DiagramaComponentes](https://github.com/user-attachments/assets/1d3ec978-2651-4927-aeae-ea10e2853edb)
 
-*Substitua os links acima pelos arquivos reais após adicioná-los à pasta `wiki/images/`.*
 
 ## 🔄 Camadas
 
