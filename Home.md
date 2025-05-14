@@ -72,3 +72,17 @@ sos-backend/
 - **Models**: persistência usando arquivos JSON
 - **Middlewares**: autenticação JWT
 
+# 🚀 Instalação
+
+## Pré-requisitos
+
+- Node.js 18+
+- Git
+- (Opcional) Conta no Render, Railway ou Heroku para deploy
+
+## Passos
+
+```bash
+git clone https://github.com/usuario/sos-backend.git
+cd sos-backend
+npm install
