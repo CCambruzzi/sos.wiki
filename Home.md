@@ -31,6 +31,7 @@ O projeto segue a Clean Architecture simplificada com separação clara entre re
 
 sos-backend/
 ├── src/
+
 │ ├── controllers/
 │ ├── services/
 │ ├── models/ ← Persistência via JSON
