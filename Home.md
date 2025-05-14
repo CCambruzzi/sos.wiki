@@ -31,6 +31,10 @@ O projeto segue a Clean Architecture simplificada com separação clara entre re
 
 sos-backend/
 ├── src/
+![DiagramaComponentes](https://github.com/user-attachments/assets/7df966bf-5a37-408a-82bf-3ba4c11b19fc)
+![DiagramaContainer](https://github.com/user-attachments/assets/7e866acf-e6a9-4de4-9f9e-debab54d6513)
+![DiagramaContexto](https://github.com/user-attachments/assets/bb955cad-3963-42a9-a850-ce09168a963f)
+
 │ ├── controllers/
 │ ├── services/
 │ ├── models/ ← Persistência via JSON
@@ -60,19 +64,3 @@ sos-backend/
 - **Models**: persistência usando arquivos JSON
 - **Middlewares**: autenticação JWT
 
-## 🧩 C4 Diagrams
-
-### 1. Diagrama de Contexto ![Contexto](images/Contexto.png)
-
-### 2. Diagrama de Containers ![Containers](images/Container.png)
-
-### 3. Diagrama de Componentes ![Componentes](images/Componente.png)
-
-*Substitua os links acima pelos arquivos reais após adicioná-los à pasta `wiki/images/`.*
-
-## 🔄 Camadas
-
-- **Controllers**: lógica de entrada e saída da API
-- **Services**: regras de negócio (pode ser expandido)
-- **Models**: persistência usando arquivos JSON
-- **Middlewares**: autenticação JWT
