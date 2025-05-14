@@ -34,14 +34,21 @@ sos-backend/
 
 │ ├── controllers/
 
-│ ├── services/ 
+│ ├── services/
+ 
 │ ├── models/ ← Persistência via JSON 
-│ ├── routes/ 
+│ ├── routes/
+ 
 │ ├── middlewares/
+
 │ ├── utils/
+
 │ └── config/
+
 ├── app.js
+
 ├── server.js
+
 └── .env
 
 
