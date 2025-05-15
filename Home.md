@@ -6,6 +6,7 @@ Esse projeto é um sistema de alertas inteligentes que utiliza dados da API da O
 
 
 🧱 2. Stack Utilizada (Tecnologias)
+
 Backend em Node.js com Express.js
 
 Integração com API externa (OpenWeatherMap)
