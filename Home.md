@@ -1,7 +1,35 @@
 # SOS Backend
 
-Este projeto é uma API RESTful desenvolvida em Node.js com Express, estruturada com Clean Architecture simplificada. Ela permite o gerenciamento de usuários e alertas/tarefas. O projeto utiliza autenticação JWT e persistência de dados por meio de arquivos JSON.
+📌 1. Objetivo do Projeto
 
+“Esse projeto é um sistema de alertas inteligentes que utiliza dados da API da OpenWeatherMap para detectar eventos climáticos críticos e salvar alertas automaticamente, como: chuvas fortes, ventos, calor extremo, frio extremo e baixa umidade.”
+
+🧱 2. Stack Utilizada (Tecnologias)
+Backend em Node.js com Express.js
+
+Integração com API externa (OpenWeatherMap)
+
+Banco de dados baseado em JSON local (arquivo alertas.json)
+
+Comunicação HTTP via padrão REST
+
+🔍 3. Principais Funcionalidades
+
+Consulta o clima em tempo real da cidade via API
+
+Gera alertas automáticos com base em:
+
+Condições como chuva ou tempestade
+
+Temperatura muito alta ou baixa
+
+Ventos fortes
+
+Baixa umidade
+
+Exibe os alertas ativos no navegador (GET /)
+
+Salva todos os alertas em um arquivo JSON
 ---
 
 ## 🔧 Funcionalidades
