@@ -60,27 +60,13 @@ O projeto segue a Clean Architecture simplificada com separação clara entre re
 ## 🧱 Estrutura de Pastas
 
 sos-backend/
-├── src/
+controllers/ → lógica das rotas
 
-│ ├── controllers/
+routes/ → definição das rotas REST
 
-│ ├── services/
- 
-│ ├── models/ ← Persistência via JSON 
+data/alertas.json → banco de dados local
 
-│ ├── routes/
- 
-│ ├── middlewares/
-
-│ ├── utils/
-
-│ └── config/
-
-├── app.js
-
-├── server.js
-
-└── .env
+server.js → ponto de entrada da aplicação
 
 
 ## 🧩 C4 Diagrams
