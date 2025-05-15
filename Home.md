@@ -3,7 +3,7 @@
 📌 1. Objetivo do Projeto
 
 Esse projeto é um sistema de alertas inteligentes que utiliza dados da API da OpenWeatherMap para detectar eventos climáticos críticos e salvar alertas automaticamente, como: chuvas fortes, ventos, calor extremo, frio extremo e baixa umidade.
-
+----
 
 🧱 2. Stack Utilizada (Tecnologias)
 
@@ -14,7 +14,7 @@ Integração com API externa (OpenWeatherMap)
 Banco de dados baseado em JSON local (arquivo alertas.json)
 
 Comunicação HTTP via padrão REST
-
+----
 
 🔍 3. Principais Funcionalidades
 
@@ -81,18 +81,3 @@ server.js → ponto de entrada da aplicação
 ### 3. Diagrama de Componentes 
 ![DiagramaComponentes](https://github.com/user-attachments/assets/1d3ec978-2651-4927-aeae-ea10e2853edb)
 
-
-## 🔄 Camadas
-
-- **Controllers**: lógica de entrada e saída da API
-- **Services**: regras de negócio (pode ser expandido)
-- **Models**: persistência usando arquivos JSON
-- **Middlewares**: autenticação JWT
-
-# 🚀 Instalação
-
-## Pré-requisitos
-
-- Node.js 18+
-- Git
-- (Opcional) Conta no Render, Railway ou Heroku para deploy
